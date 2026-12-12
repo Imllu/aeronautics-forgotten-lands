@@ -970,7 +970,7 @@ hash = "1e35e99f13f39ccff5cd99f9cf9082abf684a476c6bb465e28d78b1ba3dafae4"
 
 [[files]]
 file = "config/paxi/resourcepack_load_order.json"
-hash = "01ebbbfd2ddde9d86f98a3f122ddd76dc88a3bb04e04eca5efa6f55c59df8371"
+hash = "f177b0faa556887bb5f2a59e77b49b5f36da1ecfed3464473e4e680f081c7a01"
 
 [[files]]
 file = "config/paxi/resourcepacks/3d-muskets-1-2.pw.toml"
@@ -984,6 +984,10 @@ hash = "9d569cadb1d2952cc2b2f27a5c528bc67c58355474dab973889286423e9bc3ea"
 [[files]]
 file = "config/paxi/resourcepacks/Forgotten Lands Farcr Extras.zip"
 hash = "b64f106258a7c7f69d4c1699f5bc857ad0b231aaa72521d1ff7155c4876e64da"
+
+[[files]]
+file = "config/paxi/resourcepacks/Forgotten Lands UA.zip"
+hash = "348339816dc4143c1ba7a6c06c1b9ca878cc3326ceec8eebb237a37267ced0e4"
 
 [[files]]
 file = "config/paxi/resourcepacks/VanillaTweaks.zip"
