@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 10387312,
+    "separation": 10,
+    "spacing": 65,
+    "exclusion_zone": {
+      "other_set": "create_ltab:thecastle",
+      "chunk_count": 10
+    }
+  },
+  "structures": [
+    {
+      "structure": "create_ltab:pillage",
+      "weight": 1
+    }
+  ]
+}

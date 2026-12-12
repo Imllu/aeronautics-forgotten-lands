@@ -1,0 +1,240 @@
+{
+  "name": "revampedvillages:desert/pool",
+  "fallback": "revampedvillages:desert/end",
+  "elements": [
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:desert/house/small_house_1",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:desert/house/small_house_2",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:desert/house/small_house_3",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:desert/house/small_house_4",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 20,
+      "element": {
+        "location": "revampedvillages:desert/house/medium_house_1",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 20,
+      "element": {
+        "location": "revampedvillages:desert/house/medium_house_2",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "location": "revampedvillages:desert/worker/armorer",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "location": "revampedvillages:desert/worker/butcher",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 7,
+      "element": {
+        "location": "revampedvillages:desert/worker/church",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "location": "revampedvillages:desert/worker/fletcher",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "location": "revampedvillages:desert/worker/fisherman",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "location": "revampedvillages:desert/worker/mason",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "location": "revampedvillages:desert/worker/shepherd",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "location": "revampedvillages:desert/worker/tannery",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "location": "revampedvillages:desert/worker/toolsmith",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "location": "revampedvillages:desert/worker/weaponsmith",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:desert/road/path_1",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "terrain_matching",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:desert/road/path_2",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "terrain_matching",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:desert/road/path_3",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "terrain_matching",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:desert/road/path_4",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "terrain_matching",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:desert/main_road",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "terrain_matching",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:desert/town_road",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "terrain_matching",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:desert/house/accessory_farm",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:desert/house/accessory_pen",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "location": "revampedvillages:desert/cartographer",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "location": "revampedvillages:desert/worker/library",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    }
+  ]
+}

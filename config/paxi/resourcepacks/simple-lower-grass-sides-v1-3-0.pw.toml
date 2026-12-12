@@ -1,0 +1,13 @@
+name = "Simple Lower Grass Sides 1.3.0"
+filename = "Simple Lower Grass Sides v1.3.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yANRnOx8/versions/S1rUIKTX/Simple%20Lower%20Grass%20Sides%20v1.3.0.zip"
+hash-format = "sha512"
+hash = "174a851880365c3ba0fa1b6dd6f3c3844894074bf34bf137cde697b813307e2cf66d4644cbf07e31425d5d32b90651a9b759c9b70534a20ffc5b5a2c241ed625"
+
+[update]
+[update.modrinth]
+mod-id = "yANRnOx8"
+version = "S1rUIKTX"

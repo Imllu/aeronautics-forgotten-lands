@@ -1,0 +1,13 @@
+{
+  "tooltip.forgotten_lands.glowshroom_forest": "Встречается в пещерном биоме «Светогрибной лес»",
+  "tooltip.forgotten_lands.molten_cavern": "Встречается в пещерном биоме «Расплавленные пещеры»",
+  "tooltip.forgotten_lands.sandy_catacombs": "Встречается в пещерном биоме «Песчаные катакомбы»",
+  "tooltip.forgotten_lands.crystal_canyons": "Встречается в пещерном биоме «Кристальные каньоны»",
+  "tooltip.forgotten_lands.the_end": "Встречается в Крае",
+  "tooltip.forgotten_lands.pink_salt_caves": "Встречается в биоме «Пещеры розовой соли»",
+  "map.forgotten_lands.castle": "Карта к замку",
+  "map.forgotten_lands.glowshroom_forest": "Карта к Светогрибному лесу",
+  "map.forgotten_lands.molten_cavern": "Карта к Расплавленным пещерам",
+  "map.forgotten_lands.crystal_canyons": "Карта к Кристальным каньонам",
+  "map.forgotten_lands.sandy_catacombs": "Карта к Песчаным катакомбам"
+}

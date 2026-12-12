@@ -1,0 +1,13 @@
+name = "3D Muskets 1.2"
+filename = "3D Muskets 1.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/CnHKbzuv/versions/ybI8ZejG/3D%20Muskets%201.2.zip"
+hash-format = "sha512"
+hash = "00c317ae5273defe892d810d60a3b08534584eafcafe9773a08d22865474dc913fda23e4b961e0bfe0b635758c63e41f79117c57701cb467a0c0be463e675311"
+
+[update]
+[update.modrinth]
+mod-id = "CnHKbzuv"
+version = "ybI8ZejG"

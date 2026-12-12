@@ -1,0 +1,53 @@
+[watcher]
+	#Herobrine sometimes appears far away and watches you.
+	enabled = true
+	#Average minutes between appearances (it is random).
+	# Default: 15.0
+	# Range: 1.0 ~ 1440.0
+	averageMinutes = 15.0
+	#Closest distance (blocks) he appears at.
+	# Default: 40
+	# Range: 16 ~ 120
+	minDistance = 40
+	#Farthest distance (blocks) he appears at.
+	# Default: 70
+	# Range: 16 ~ 128
+	maxDistance = 70
+	#He vanishes when you come closer than this many blocks.
+	# Default: 25
+	# Range: 2 ~ 100
+	vanishDistance = 25
+	#He vanishes after you look straight at him for this long.
+	# Default: 3.0
+	# Range: 0.0 ~ 60.0
+	stareSeconds = 3.0
+	#If nobody notices him, he leaves after this many seconds.
+	# Default: 120
+	# Range: 5 ~ 3600
+	lifetimeSeconds = 120
+
+[screamers]
+	#Herobrine sometimes stands right behind you and vanishes with a creepy sound when you notice him.
+	enabled = true
+	#Average minutes between screamers (it is random).
+	# Default: 40.0
+	# Range: 1.0 ~ 1440.0
+	averageMinutes = 40.0
+	#Never two screamers closer together than this.
+	# Default: 15.0
+	# Range: 0.0 ~ 1440.0
+	minCooldownMinutes = 15.0
+	#If you do not turn around, he leaves quietly after this many seconds.
+	# Default: 20
+	# Range: 2 ~ 600
+	lifetimeSeconds = 20
+
+[general]
+	#Nothing happens during the first minutes after joining a world.
+	# Default: 5.0
+	# Range: 0.0 ~ 1440.0
+	firstAppearanceMinutes = 5.0
+	#Only the player he came for can see him (other players see nothing).
+	visibleOnlyToTarget = true
+	#Dimensions where he can appear.
+	dimensions = ["minecraft:overworld"]

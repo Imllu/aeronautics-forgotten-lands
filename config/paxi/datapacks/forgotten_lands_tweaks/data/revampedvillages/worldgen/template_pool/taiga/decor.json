@@ -1,0 +1,60 @@
+{
+  "name": "revampedvillages:taiga/decor",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:taiga/decor/tree_1",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:taiga/decor/tree_2",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:taiga/decor/well",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:taiga/decor/market",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:taiga/decor/berry",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:taiga/decor/pumpkin",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    }
+  ]
+}

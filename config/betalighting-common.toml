@@ -1,0 +1,16 @@
+#Whether the Beta 1.7.3 lighting curve replaces the modern one
+enabled = true
+#Minimum brightness added to every light level. Authentic Beta was 0.05; 0.0 gives true pitch-black in unlit areas
+# Default: 0.0
+# Range: 0.0 ~ 1.0
+ambientFloor = 0.0
+#How much dimmer each light level is than the one above it. Authentic Beta is 0.8 (each level is 80% as bright). Lower = darker, steeper falloff toward unlit areas
+# Default: 0.7
+# Range: 0.01 ~ 0.99
+falloff = 0.7
+#Ignore the video settings Brightness slider so shadows never get gamma-lifted back to modern levels (behaves as if it's locked to Moody)
+flattenBrightnessSlider = true
+#Strip color tint from the lightmap so light levels are pure grayscale, like Beta's lightmap was
+grayscale = true
+#Apply the darkened curve to dimensions with no natural skylight (Nether, End, and similar modded dimensions). These never reach full-brightness light levels the way a sunlit Overworld does, so the same falloff reads much darker there. Off by default so those dimensions keep vanilla brightness.
+darkenDimensionsWithoutSkylight = false

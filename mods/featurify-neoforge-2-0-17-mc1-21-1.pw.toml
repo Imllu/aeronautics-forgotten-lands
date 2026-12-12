@@ -1,0 +1,13 @@
+name = "Featurify 2.0.17"
+filename = "featurify-neoforge-2.0.17+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BXeGCdww/versions/NaJhZ1PQ/featurify-neoforge-2.0.17%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "32a67946a498fb4385ed404c4a525dd13da763300d9e021b8c71807b8256bf06e722ce2eb25fdc1aef42b5bd8989cd17067ba149fbf8b79b5bedd44da9415fdd"
+
+[update]
+[update.modrinth]
+mod-id = "BXeGCdww"
+version = "NaJhZ1PQ"

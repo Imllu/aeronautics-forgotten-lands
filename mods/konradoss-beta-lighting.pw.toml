@@ -1,0 +1,13 @@
+name = "Konrados's Old Lighting"
+filename = "betalighting-1.0.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "efb4146ca0a35cdcb8df31d7e3c969887248e13b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8541847
+project-id = 1632112

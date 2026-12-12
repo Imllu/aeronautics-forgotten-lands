@@ -1,0 +1,8 @@
+{
+  "id": "evil_eye",
+  "rarity": "rare",
+  "loot_to_inject_id": "forgotten_lands:endrem/evil_eye",
+  "loot_tables_id": [
+    "minecraft:chests/ancient_city"
+  ]
+}

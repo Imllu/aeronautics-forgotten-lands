@@ -1,0 +1,177 @@
+{
+  "name": "revampedvillages:snowy/end",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:snowy/house/small_house_1",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:snowy/house/small_house_2",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:snowy/house/small_house_3",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 20,
+      "element": {
+        "location": "revampedvillages:snowy/house/medium_house_1",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 20,
+      "element": {
+        "location": "revampedvillages:snowy/house/medium_house_2",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "revampedvillages:snowy/worker/armorer",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "revampedvillages:snowy/worker/butcher",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "revampedvillages:snowy/worker/cartographer",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "revampedvillages:snowy/worker/cleric",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "revampedvillages:snowy/worker/fisherman",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "revampedvillages:snowy/worker/fletcher",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "revampedvillages:snowy/worker/library",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "revampedvillages:snowy/worker/mason",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "revampedvillages:snowy/worker/shepherd",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "revampedvillages:snowy/worker/tannery",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "revampedvillages:snowy/worker/toolsmith",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "revampedvillages:snowy/worker/weaponsmith",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "revampedvillages:snowy/house/accessory_barn",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "revampedvillages:snowy/house/accessory_farm",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    }
+  ]
+}

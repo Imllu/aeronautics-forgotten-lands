@@ -1,0 +1,13 @@
+name = "Aeronautics: Forgotten Lands"
+author = "Imllu"
+version = "alpha-1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "bf244b82f0c987d0ef49766a1fd9d7e5585d258f75c8640d6f188aeaaf7f2bda"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

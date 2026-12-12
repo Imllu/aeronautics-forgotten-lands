@@ -1,0 +1,51 @@
+{
+  "name": "revampedvillages:savanna/decor",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:savanna/decor/tree_1",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:savanna/decor/tree_2",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:savanna/decor/tree_small",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:savanna/decor/melon",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    },
+    {
+      "weight": 30,
+      "element": {
+        "location": "revampedvillages:savanna/decor/well",
+        "processors": "forgotten_lands:village_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:legacy_single_pool_element"
+      }
+    }
+  ]
+}

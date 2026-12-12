@@ -1,0 +1,13 @@
+name = "1.21.1-1.0.0"
+filename = "End Remastered Remastered 1.21.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/3GgcVFTv/versions/JSEOZtt4/End%20Remastered%20Remastered%201.21.1.zip"
+hash-format = "sha512"
+hash = "d9f617889b6d3d3b753bddd748c59dd5800020347767c1c0f944400cb81bcc28065626ef88c32197236eb9eeb4837b193ccc43ab83c9495f53afad80908953f5"
+
+[update]
+[update.modrinth]
+mod-id = "3GgcVFTv"
+version = "JSEOZtt4"
