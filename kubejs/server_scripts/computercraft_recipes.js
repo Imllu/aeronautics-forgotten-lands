@@ -17,11 +17,12 @@ ServerEvents.recipes(event => {
 
   // keeps the computer's id / label / files when upgrading (CC's own transform recipe type)
   const transform = (out, from, pattern, key, id) => {
+    // no `const` inside the loop: Rhino binds it once, so every key got the first ingredient
     const k = {}
-    for (let c in key) {
-      const v = key[c]
+    Object.keys(key).forEach(c => {
+      let v = key[c]
       k[c] = v.startsWith('#') ? { tag: v.substring(1) } : { item: v }
-    }
+    })
     event.custom({
       type: 'computercraft:transform_shaped',
       category: 'redstone',

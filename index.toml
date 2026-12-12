@@ -1300,7 +1300,7 @@ hash = "cf845e0a4b65fcaaf4216129c2957e3298c780a3f421c8142c628426848373fb"
 
 [[files]]
 file = "kubejs/server_scripts/computercraft_recipes.js"
-hash = "feec598f1ddcd51f3d5a947bbbf6f73f24e1e9b685cf7364796799a0ea2cf2ab"
+hash = "4c9dd9c4da38cd08b4b53dce0eb580dbf00e32a65b9d3e82c908f725475f58d8"
 
 [[files]]
 file = "kubejs/server_scripts/createutilities_recipes.js"
@@ -1765,6 +1765,11 @@ metafile = true
 [[files]]
 file = "mods/inventory-sorter.pw.toml"
 hash = "01d2dc33988b6daf0fad9a63b7474832d3876455d1119d6c6e1dde9d203ad718"
+metafile = true
+
+[[files]]
+file = "mods/jade-1-21-1-neoforge-15-10-6.pw.toml"
+hash = "642dfcbd79364a849252a07f24369387f1b5fb1b5e445deaafef4971ee8935e8"
 metafile = true
 
 [[files]]
