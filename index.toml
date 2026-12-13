@@ -2068,6 +2068,11 @@ hash = "5da3b059675d4d4da58d16e0f20a5ac7b9f153592a2db98c04bf04797dcbf9e5"
 metafile = true
 
 [[files]]
+file = "mods/treephysics-neoforge-1-21-1-2-4.pw.toml"
+hash = "950aa2329b5588d42f959ccbfcad8501d6a2e9622639c1023b47562f37b7835b"
+metafile = true
+
+[[files]]
 file = "mods/trimmed-neo-1-21-3-0-0.pw.toml"
 hash = "3afe785e7e086820c12451709a06daf51802ca3008b69d842a655f7d12f801db"
 metafile = true
