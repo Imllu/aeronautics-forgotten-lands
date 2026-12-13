@@ -442,7 +442,7 @@ hash = "a4e7d2d6bac537024dda0a613d6edfbb114cb4971e692e010cf5a43cb743e675"
 
 [[files]]
 file = "config/fancytoasts/general.json"
-hash = "98e982c1e09f861d6d8e804d867f4b92aab247d0ce7ad2a35fb1f34e0760866c"
+hash = "ee4ce23b64cee4bf6138320ea815fa4691d191bfb33ab78ca7022633765cae2b"
 
 [[files]]
 file = "config/fancytoasts/toast.json"

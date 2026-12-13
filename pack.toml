@@ -1,12 +1,12 @@
 name = "Aeronautics: Forgotten Lands"
 author = "Imllu"
-version = "InDev-0.3"
+version = "InDev-0.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9bd6f91a9a5488f5263a16cb18f9f40d7bb3d4843360816b02b68184d7541398"
+hash = "13b298587f13d3f7b43449a51f01015a51d4a682e1ea049cd2aaeee585ac4d19"
 
 [versions]
 minecraft = "1.21.1"
